@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Minhas Faturas - Nexxt Telecom</title>
+
+    <link rel="stylesheet" href="../css/global/reset.css" />
+    <link rel="stylesheet" href="../css/global/variables.css" />
+    <link rel="stylesheet" href="../css/global/body.css" />
+
+    <link rel="stylesheet" href="../css/pages/cliente.css" />
+    <link rel="stylesheet" href="../css/pages/faturas.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="area-cliente">
+      <aside class="menu-cliente">
+        <div class="login-logo">
+          <a href="../index.html" class="logo-link">
+            <img src="../img/logo.png" alt="Nexxt Telecom" />
+          </a>
+        </div>
+
+        <nav>
+          <a href="cliente.html"> Início </a>
+
+          <a href="perfil.html"> Meu Perfil </a>
+
+          <a href="faturas.html" class="ativo"> Minhas Faturas </a>
+
+          <a href="suporte.html"> Suporte </a>
+
+          <a href="configuracoes.html"> Configurações </a>
+
+          <a href="login.html"> Sair </a>
+        </nav>
+      </aside>
+
+      <main class="conteudo-cliente">
+        <div class="cabecalho-cliente">
+          <div>
+            <h1>Minhas Faturas</h1>
+
+            <p>Consulte suas faturas e emita a segunda via do boleto.</p>
+          </div>
+        </div>
+
+        <div class="resumo-faturas">
+          <div class="resumo-card">
+            <h3>Próximo vencimento</h3>
+
+            <span>10/08/2026</span>
+          </div>
+
+          <div class="resumo-card">
+            <h3>Valor da fatura</h3>
+
+            <span>R$ 89,90</span>
+          </div>
+
+          <div class="resumo-card">
+            <h3>Situação</h3>
+
+            <span class="status-pendente">Pendente</span>
+          </div>
+        </div>
+
+        <section class="box-faturas">
+          <div class="titulo-faturas">
+            <h2>Histórico de faturas</h2>
+          </div>
+
+          <div class="tabela-responsiva">
+            <table>
+              <thead>
+                <tr>
+                  <th>Mês</th>
+                  <th>Vencimento</th>
+                  <th>Valor</th>
+                  <th>Status</th>
+                  <th>Boleto</th>
+                </tr>
+              </thead>
+
+              <tbody>
+                <tr>
+                  <td>Agosto/2026</td>
+                  <td>10/08/2026</td>
+                  <td>R$ 89,90</td>
+
+                  <td>
+                    <span class="etiqueta pendente"> Pendente </span>
+                  </td>
+
+                  <td>
+                    <a href="#" class="btn-boleto"> Segunda via </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Julho/2026</td>
+                  <td>10/07/2026</td>
+                  <td>R$ 89,90</td>
+
+                  <td>
+                    <span class="etiqueta pago"> Pago </span>
+                  </td>
+
+                  <td>
+                    <a href="#" class="btn-boleto"> Visualizar </a>
+                  </td>
+                </tr>
+
+                <tr>
+                  <td>Junho/2026</td>
+                  <td>10/06/2026</td>
+                  <td>R$ 89,90</td>
+
+                  <td>
+                    <span class="etiqueta pago"> Pago </span>
+                  </td>
+
+                  <td>
+                    <a href="#" class="btn-boleto"> Visualizar </a>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </section>
+    <script src="../js/faturas.js"></script>
+  </body>
+</html>

@@ -1,0 +1,34 @@
+/* ==========================================
+   BENEFÍCIOS
+========================================== */
+
+.beneficios {
+  width: 100%;
+  padding: 110px 8%;
+}
+
+.titulo-beneficios {
+  text-align: center;
+}
+
+.titulo-beneficios h2 {
+  font-size: 46px;
+  margin-top: 15px;
+}
+
+.titulo-beneficios p {
+  color: var(--cinza);
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+.beneficio h3 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+.beneficio p {
+  color: var(--cinza);
+  margin-top: 15px;
+  line-height: 1.7;
+}

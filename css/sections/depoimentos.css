@@ -1,0 +1,35 @@
+/* ==========================================
+   DEPOIMENTOS
+========================================== */
+
+.depoimentos {
+  width: 100%;
+  padding: 110px 8%;
+}
+
+.titulo-depoimentos {
+  text-align: center;
+}
+
+.titulo-depoimentos span {
+  color: var(--verde);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.titulo-depoimentos h2 {
+  font-size: 46px;
+  margin-top: 15px;
+}
+
+.card-depoimentos h3 {
+  margin-top: 10px;
+  font-size: 26px;
+}
+
+.card-depoimentos p {
+  color: var(--cinza);
+  margin-top: 15px;
+  line-height: 1.7;
+}

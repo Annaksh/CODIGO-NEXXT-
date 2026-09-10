@@ -1,0 +1,52 @@
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media (max-width: 991px) {
+  .menu {
+    display: none;
+  }
+
+  .btn-topo {
+    display: none;
+  }
+
+  .banner {
+    flex-direction: column;
+
+    padding: 60px 5%;
+
+    text-align: center;
+  }
+
+  .banner-texto,
+  .banner-imagem {
+    width: 100%;
+  }
+
+  .banner-texto h1 {
+    font-size: 42px;
+  }
+
+  .titulo-planos h1,
+  .titulo-beneficios h2,
+  .titulo-faq h2,
+  .titulo-depoimentos h2,
+  .titulo-localizacao h2 {
+    font-size: 34px;
+  }
+
+  .card-plano,
+  .beneficio,
+  .card-depoimentos {
+    width: 100%;
+  }
+
+  .rodape {
+    flex-direction: column;
+  }
+
+  .img {
+    height: 260px;
+  }
+}

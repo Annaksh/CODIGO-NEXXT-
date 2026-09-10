@@ -1,0 +1,386 @@
+/* ==========================================
+   ÁREA DO CLIENTE - NEXXT TELECOM
+========================================== */
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: #020202;
+}
+
+/* ==========================================
+   ESTRUTURA PRINCIPAL
+========================================== */
+
+.area-cliente {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  background:
+    radial-gradient(
+      circle at top right,
+      rgba(57, 255, 20, 0.08),
+      transparent 35%
+    ),
+    linear-gradient(to bottom, #020202, #050505, #020202);
+}
+
+/* ==========================================
+   MENU LATERAL
+========================================== */
+
+.menu-cliente {
+  width: 270px;
+  min-width: 270px;
+  min-height: 100vh;
+  padding: 40px 25px;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 10, 10, 0.98),
+    rgba(5, 5, 5, 0.98)
+  );
+  border-right: 1px solid rgba(57, 255, 20, 0.12);
+  position: sticky;
+  top: 0;
+}
+
+.logo-cliente {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 45px;
+}
+
+.logo-cliente img {
+  width: 170px;
+  display: block;
+}
+
+.menu-cliente nav {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.menu-cliente nav a {
+  width: 100%;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  padding: 0 18px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.02);
+  color: #d8d8d8;
+  font-size: 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu-cliente nav a:hover {
+  color: var(--verde);
+  background: rgba(57, 255, 20, 0.08);
+  border-color: rgba(57, 255, 20, 0.12);
+  transform: translateX(5px);
+}
+
+.menu-cliente nav a.ativo {
+  color: var(--verde);
+  background: linear-gradient(
+    90deg,
+    rgba(57, 255, 20, 0.14),
+    rgba(57, 255, 20, 0.04)
+  );
+  border-color: rgba(57, 255, 20, 0.18);
+}
+
+/* ==========================================
+   CONTEÚDO PRINCIPAL
+========================================== */
+
+.conteudo-cliente {
+  flex: 1;
+  width: calc(100% - 270px);
+  padding: 50px;
+}
+
+.cabecalho-cliente {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cabecalho-cliente h1 {
+  color: #ffffff;
+  font-size: 42px;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.cabecalho-cliente p {
+  color: var(--cinza);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ==========================================
+   CARDS PRINCIPAIS
+========================================== */
+
+.cards-cliente {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.card-cliente {
+  min-height: 180px;
+  padding: 35px 30px;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.95),
+    rgba(8, 8, 8, 0.95)
+  );
+  border: 1px solid rgba(57, 255, 20, 0.12);
+  border-radius: 26px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.05);
+  transition: 0.4s;
+}
+
+.card-cliente::after {
+  content: "";
+  width: 100%;
+  height: 4px;
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(90deg, #39ff14, #00c853);
+}
+
+.card-cliente:hover {
+  transform: translateY(-8px);
+  border-color: var(--verde);
+  box-shadow: var(--sombra-verde);
+}
+
+.card-cliente h3 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.card-cliente span {
+  color: var(--verde);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.card-cliente .status-ativo {
+  font-size: 25px;
+}
+
+/* ==========================================
+   ÁREA DE ATALHOS
+========================================== */
+
+.atalhos-cliente {
+  width: 100%;
+  margin-top: 65px;
+}
+
+.titulo-area h2 {
+  color: #ffffff;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+.atalhos-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.atalho {
+  min-height: 190px;
+  padding: 35px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.95),
+    rgba(8, 8, 8, 0.95)
+  );
+
+  border: 1px solid rgba(57, 255, 20, 0.12);
+  border-radius: 24px;
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.atalho::before {
+  content: "";
+  width: 220px;
+  height: 220px;
+  position: absolute;
+  top: -140px;
+  right: -140px;
+  border-radius: 50%;
+  background: rgba(57, 255, 20, 0.06);
+  filter: blur(60px);
+}
+
+.atalho:hover {
+  transform: translateY(-8px);
+  border-color: var(--verde);
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.1);
+}
+
+.atalho h3 {
+  color: #ffffff;
+  font-size: 24px;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.atalho p {
+  color: var(--cinza);
+  font-size: 15px;
+  line-height: 1.7;
+  position: relative;
+  z-index: 1;
+}
+
+/* ==========================================
+   WHATSAPP
+========================================== */
+
+.whatsapp-cliente {
+  width: 65px;
+  height: 65px;
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #25d366;
+  border-radius: 50%;
+  box-shadow: 0 0 25px rgba(37, 211, 102, 0.5);
+  transition: 0.3s;
+  z-index: 9999;
+}
+
+.whatsapp-cliente:hover {
+  transform: scale(1.1);
+}
+
+.whatsapp-cliente img {
+  width: 34px;
+}
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media (max-width: 1100px) {
+  .cards-cliente,
+  .atalhos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .area-cliente {
+    flex-direction: column;
+  }
+
+  .menu-cliente {
+    width: 100%;
+    min-width: 100%;
+    min-height: auto;
+    padding: 25px 20px;
+    position: static;
+    border-right: none;
+    border-bottom: 1px solid rgba(57, 255, 20, 0.12);
+  }
+
+  .logo-cliente {
+    margin-bottom: 25px;
+  }
+
+  .logo-cliente img {
+    width: 145px;
+  }
+
+  .menu-cliente nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .menu-cliente nav a {
+    width: auto;
+    min-height: 46px;
+    padding: 0 16px;
+  }
+
+  .menu-cliente nav a:hover {
+    transform: translateY(-3px);
+  }
+
+  .conteudo-cliente {
+    width: 100%;
+    padding: 35px 20px;
+  }
+
+  .cabecalho-cliente h1 {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 650px) {
+  .cards-cliente,
+  .atalhos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .card-cliente,
+  .atalho {
+    width: 100%;
+  }
+
+  .cabecalho-cliente h1 {
+    font-size: 30px;
+  }
+
+  .titulo-area h2 {
+    font-size: 28px;
+  }
+
+  .whatsapp-cliente {
+    width: 58px;
+    height: 58px;
+
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .whatsapp-cliente img {
+    width: 30px;
+  }
+}

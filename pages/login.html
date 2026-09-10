@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Login - Nexxt Telecom</title>
+
+    <link rel="stylesheet" href="../css/global/reset.css" />
+    <link rel="stylesheet" href="../css/global/variables.css" />
+    <link rel="stylesheet" href="../css/global/body.css" />
+
+    <link rel="stylesheet" href="../css/pages/login.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="login">
+      <div class="login-box">
+        <div class="login-logo">
+          <a href="../index.html" class="logo-link">
+            <img src="../img/logo.png" alt="Nexxt Telecom" />
+          </a>
+        </div>
+
+        <h1>Área do Cliente</h1>
+
+        <p>Entre com seus dados para acessar as informações do seu plano.</p>
+
+        <form id="form-login">
+          <div class="input-group">
+            <label for="email">E-mail</label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Digite seu e-mail"
+              required
+            />
+          </div>
+
+          <div class="input-group">
+            <label for="senha">Senha</label>
+
+            <input
+              type="password"
+              id="senha"
+              name="senha"
+              placeholder="Digite sua senha"
+              required
+            />
+          </div>
+
+          <div class="login-opcoes">
+            <a href="#" class="recuperar"> Recuperar senha </a>
+          </div>
+
+          <button type="submit" class="btn-login">Entrar</button>
+        </form>
+
+        <div class="cadastro-link">
+          <span> Ainda não possui uma conta? </span>
+
+          <a href="cadastro.html"> Cadastrar </a>
+        </div>
+      </div>
+    </section>
+
+    <script src="../js/login.js"></script>
+  </body>
+</html>

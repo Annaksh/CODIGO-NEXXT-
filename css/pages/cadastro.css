@@ -1,0 +1,220 @@
+/* ==========================================
+   CADASTRO - NEXXT TELECOM
+========================================== */
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+  background: #020202;
+}
+
+/* ==========================================
+   ÁREA PRINCIPAL
+========================================== */
+
+.cadastro {
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background:
+    radial-gradient(circle at top, rgba(57, 255, 20, 0.08), transparent 35%),
+    linear-gradient(to bottom, #020202, #050505, #020202);
+}
+
+/* ==========================================
+   CAIXA DE CADASTRO
+========================================== */
+
+.cadastro-box {
+  width: 100%;
+  max-width: 520px;
+
+  padding: 50px 40px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.95),
+    rgba(8, 8, 8, 0.95)
+  );
+
+  border: 1px solid rgba(57, 255, 20, 0.15);
+
+  border-radius: 30px;
+
+  text-align: center;
+
+  box-shadow:
+    0 0 20px rgba(57, 255, 20, 0.08),
+    0 0 50px rgba(57, 255, 20, 0.04);
+}
+
+/* ==========================================
+   LOGO DO CADASTRO
+========================================== */
+
+.cadastro-logo {
+  width: 100%;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.cadastro-logo a {
+  display: inline-block;
+  line-height: 0;
+}
+
+.cadastro-logo img {
+  width: 250px;
+  max-width: 140px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  transition: 0.3s;
+}
+
+.cadastro-logo a:hover img {
+  transform: scale(1.03);
+}
+
+/* ==========================================
+   TÍTULO E TEXTO
+========================================== */
+
+.cadastro-box h1 {
+  color: #ffffff;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.cadastro-box > p {
+  color: var(--cinza);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+}
+
+/* ==========================================
+   CAMPOS
+========================================== */
+
+.input-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.input-group input {
+  width: 100%;
+  height: 55px;
+  padding: 0 18px;
+  background: #050505;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  color: #ffffff;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: var(--verde);
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.15);
+}
+
+/* ==========================================
+   BOTÃO
+========================================== */
+
+.btn-cadastro {
+  width: 100%;
+  height: 58px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(90deg, #39ff14, #00c853);
+  color: #000000;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-cadastro:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 25px rgba(57, 255, 20, 0.35);
+}
+
+/* ==========================================
+   LINK PARA LOGIN
+========================================== */
+
+.cadastro-login {
+  margin-top: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.cadastro-login span {
+  color: var(--cinza);
+}
+
+.cadastro-login a {
+  color: var(--verde);
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.cadastro-login a:hover {
+  text-shadow: 0 0 10px rgba(57, 255, 20, 0.7);
+}
+
+/* ==========================================
+   RESPONSIVO
+========================================== */
+
+@media (max-width: 600px) {
+  .cadastro {
+    padding: 25px 15px;
+  }
+
+  .cadastro-box {
+    padding: 40px 25px;
+  }
+
+  .cadastro-box h1 {
+    font-size: 30px;
+  }
+
+  .cadastro-logo img {
+    width: 145px;
+  }
+
+  @media (max-width: 600px) {
+    .cadastro-logo img {
+      width: 120px;
+      max-width: 120px;
+    }
+  }
+}

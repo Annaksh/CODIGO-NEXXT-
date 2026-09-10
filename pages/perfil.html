@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Meu Perfil - Nexxt Telecom</title>
+
+    <link rel="stylesheet" href="../css/global/reset.css" />
+    <link rel="stylesheet" href="../css/global/variables.css" />
+    <link rel="stylesheet" href="../css/global/body.css" />
+
+    <link rel="stylesheet" href="../css/pages/cliente.css" />
+    <link rel="stylesheet" href="../css/pages/perfil.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="area-cliente">
+      <aside class="menu-cliente">
+        <div class="login-logo">
+          <a href="../index.html" class="logo-link">
+            <img src="../img/logo.png" alt="Nexxt Telecom" />
+          </a>
+        </div>
+
+        <nav>
+          <a href="cliente.html"> Início </a>
+
+          <a href="perfil.html" class="ativo"> Meu Perfil </a>
+
+          <a href="faturas.html"> Minhas Faturas </a>
+
+          <a href="suporte.html"> Suporte </a>
+
+          <a href="configuracoes.html"> Configurações </a>
+
+          <a href="login.html"> Sair </a>
+        </nav>
+      </aside>
+
+      <main class="conteudo-cliente">
+        <div class="cabecalho-cliente">
+          <div>
+            <h1>Meu Perfil</h1>
+
+            <p>Consulte seus dados pessoais e as informações do seu plano.</p>
+          </div>
+        </div>
+
+        <section class="perfil-box">
+          <div class="perfil-topo">
+            <div class="foto-cliente">
+              <img src="../img/boneco1.png" alt="Foto do cliente" />
+            </div>
+
+            <div class="nome-cliente">
+              <h2 id="perfil-nome">Cliente</h2>
+
+              <span>Cliente Nexxt Telecom</span>
+            </div>
+          </div>
+
+          <div class="dados-perfil">
+            <div class="dado-perfil">
+              <span>Nome completo</span>
+              <p id="perfil-nome-completo">-</p>
+            </div>
+
+            <div class="dado-perfil">
+              <span>CPF</span>
+              <p id="perfil-cpf">-</p>
+            </div>
+
+            <div class="dado-perfil">
+              <span>Telefone</span>
+              <p id="perfil-telefone">-</p>
+            </div>
+
+            <div class="dado-perfil">
+              <span>E-mail</span>
+              <p id="perfil-email">-</p>
+            </div>
+
+            <div class="dado-perfil">
+              <span>Plano atual</span>
+              <p id="perfil-plano">-</p>
+            </div>
+
+            <div class="dado-perfil">
+              <span>Status</span>
+              <p id="perfil-status" class="perfil-ativo">-</p>
+            </div>
+
+            <div class="dado-perfil endereco">
+              <span>Endereço</span>
+              <p>Rua Exemplo, 100 – Canindé/CE</p>
+            </div>
+          </div>
+
+          <a href="configuracoes.html" class="btn-alterar"> Alterar dados </a>
+        </section>
+      </main>
+    </section>
+
+    <a
+      href="https://wa.me/5585992033204"
+      class="whatsapp-cliente"
+      target="_blank"
+    >
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp"
+      />
+    </a>
+    <script src="../js/perfil.js"></script>
+  </body>
+</html>

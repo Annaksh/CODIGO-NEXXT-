@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Área do Cliente - Nexxt Telecom</title>
+
+    <link rel="stylesheet" href="../css/global/reset.css" />
+    <link rel="stylesheet" href="../css/global/variables.css" />
+    <link rel="stylesheet" href="../css/global/body.css" />
+
+    <link rel="stylesheet" href="../css/pages/cliente.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <section class="area-cliente">
+      <aside class="menu-cliente">
+        <div class="login-logo">
+          <a href="../index.html" class="logo-link">
+            <img src="../img/logo.png" alt="Nexxt Telecom" />
+          </a>
+        </div>
+
+        <nav>
+          <a href="#" class="ativo"> Início </a>
+
+          <a href="perfil.html"> Meu Perfil </a>
+
+          <a href="faturas.html"> Minhas Faturas </a>
+
+          <a href="suporte.html"> Suporte </a>
+
+          <a href="configuracoes.html"> Configurações </a>
+
+          <a href="#" id="btn-sair"> Sair </a>
+        </nav>
+      </aside>
+
+      <main class="conteudo-cliente">
+        <div class="cabecalho-cliente">
+          <div>
+            <h1>Olá, <span id="nome-cliente">Cliente</span></h1>
+
+            <p>Bem-vindo à sua área do cliente.</p>
+          </div>
+        </div>
+
+        <div class="cards-cliente">
+          <div class="card-cliente">
+            <h3>Plano Atual</h3>
+
+            <span id="plano-cliente"> 600 MEGA </span>
+          </div>
+
+          <div class="card-cliente">
+            <h3>Próxima Fatura</h3>
+
+            <span> R$ 89,90 </span>
+          </div>
+
+          <div class="card-cliente">
+            <h3>Status</h3>
+
+            <span class="status-ativo"> Conexão Ativa </span>
+          </div>
+        </div>
+
+        <section class="atalhos-cliente">
+          <div class="titulo-area">
+            <h2>Acesso rápido</h2>
+          </div>
+
+          <div class="atalhos-grid">
+            <a href="faturas.html" class="atalho">
+              <h3>Segunda via</h3>
+
+              <p>Consulte ou baixe sua fatura.</p>
+            </a>
+
+            <a href="perfil.html" class="atalho">
+              <h3>Meu Perfil</h3>
+
+              <p>Consulte seus dados cadastrais.</p>
+            </a>
+
+            <a href="suporte.html" class="atalho">
+              <h3>Suporte</h3>
+
+              <p>Entre em contato com nossa equipe.</p>
+            </a>
+          </div>
+        </section>
+      </main>
+    </section>
+
+    <a
+      href="https://wa.me/5585992033204"
+      class="whatsapp-cliente"
+      target="_blank"
+    >
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/733/733585.png"
+        alt="WhatsApp"
+      />
+    </a>
+    <script src="../js/cliente.js"></script>
+  </body>
+</html>

@@ -1,0 +1,145 @@
+.resumo-faturas {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+  margin-top: 45px;
+}
+
+.resumo-card {
+  min-height: 150px;
+  padding: 30px;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.95),
+    rgba(8, 8, 8, 0.95)
+  );
+
+  border: 1px solid rgba(57, 255, 20, 0.12);
+  border-radius: 24px;
+  transition: 0.3s;
+}
+
+.resumo-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--verde);
+  box-shadow: 0 0 20px rgba(57, 255, 20, 0.1);
+}
+
+.resumo-card h3 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.resumo-card span {
+  color: var(--verde);
+  font-size: 27px;
+  font-weight: 700;
+}
+
+.resumo-card .status-pendente {
+  color: #ffcc00;
+}
+
+.box-faturas {
+  width: 100%;
+  margin-top: 60px;
+  padding: 35px;
+  background: linear-gradient(
+    180deg,
+    rgba(16, 16, 16, 0.95),
+    rgba(8, 8, 8, 0.95)
+  );
+
+  border: 1px solid rgba(57, 255, 20, 0.12);
+  border-radius: 28px;
+}
+
+.titulo-faturas h2 {
+  color: #ffffff;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.tabela-responsiva {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+}
+
+thead {
+  background: rgba(57, 255, 20, 0.08);
+}
+
+th,
+td {
+  padding: 18px;
+  text-align: left;
+}
+
+th {
+  color: var(--verde);
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+td {
+  color: #d8d8d8;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.etiqueta {
+  display: inline-flex;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.etiqueta.pago {
+  color: var(--verde);
+  background: rgba(57, 255, 20, 0.1);
+}
+
+.etiqueta.pendente {
+  color: #ffcc00;
+  background: rgba(255, 204, 0, 0.1);
+}
+
+.btn-boleto {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 16px;
+  background: linear-gradient(90deg, #39ff14, #00c853);
+  border-radius: 10px;
+  color: #000000;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-boleto:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 18px rgba(57, 255, 20, 0.25);
+}
+
+@media (max-width: 900px) {
+  .resumo-faturas {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .box-faturas {
+    padding: 25px 18px;
+  }
+}

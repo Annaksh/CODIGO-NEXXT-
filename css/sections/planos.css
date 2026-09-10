@@ -1,0 +1,52 @@
+/* ==========================================
+   PLANOS
+========================================== */
+
+.planos {
+  width: 100%;
+  padding: 110px 8%;
+}
+
+.titulo-planos {
+  text-align: center;
+}
+
+.titulo-planos span {
+  color: var(--verde);
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.titulo-planos h1 {
+  font-size: 46px;
+  margin-top: 15px;
+}
+
+.card-plano ul {
+  list-style: none;
+}
+
+.card-plano ul li {
+  color: #d8d8d8;
+  margin-bottom: 18px;
+}
+
+.card-plano a {
+  width: 100%;
+  display: block;
+  text-align: center;
+  margin-top: 35px;
+  border: 1px solid var(--verde);
+  color: var(--verde);
+  text-decoration: none;
+  padding: 16px;
+  border-radius: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.card-plano a:hover {
+  background: linear-gradient(90deg, #39ff14, #00c853);
+  color: #000;
+}
