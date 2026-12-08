@@ -2,13 +2,6 @@
    CADASTRO - NEXXT TELECOM
 ========================================== */
 
-html,
-body {
-  width: 100%;
-  min-height: 100%;
-  background: #020202;
-}
-
 /* ==========================================
    ÁREA PRINCIPAL
 ========================================== */
@@ -71,8 +64,7 @@ body {
 }
 
 .cadastro-logo img {
-  width: 250px;
-  max-width: 140px;
+  width: 140px;
   height: auto;
   display: block;
   object-fit: contain;
@@ -208,13 +200,6 @@ body {
   }
 
   .cadastro-logo img {
-    width: 145px;
-  }
-
-  @media (max-width: 600px) {
-    .cadastro-logo img {
-      width: 120px;
-      max-width: 120px;
-    }
+    width: 120px;
   }
 }

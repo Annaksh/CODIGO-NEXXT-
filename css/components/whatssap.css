@@ -25,3 +25,16 @@
 .whatsapp img {
   width: 34px;
 }
+
+@media (max-width: 600px) {
+  .whatsapp {
+    width: 58px;
+    height: 58px;
+    right: 18px;
+    bottom: 18px;
+  }
+
+  .whatsapp img {
+    width: 30px;
+  }
+}

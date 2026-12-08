@@ -28,6 +28,11 @@
     font-size: 42px;
   }
 
+  .banner-botoes {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
   .titulo-planos h1,
   .titulo-beneficios h2,
   .titulo-faq h2,
@@ -48,5 +53,35 @@
 
   .img {
     height: 260px;
+  }
+}
+
+@media (max-width: 600px) {
+  .planos,
+  .beneficios,
+  .depoimentos,
+  .faq,
+  .localizacao {
+    padding: 70px 5%;
+  }
+
+  .banner-texto h1 {
+    font-size: 34px;
+  }
+
+  .titulo-planos h1,
+  .titulo-beneficios h2,
+  .titulo-faq h2,
+  .titulo-depoimentos h2,
+  .titulo-localizacao h2 {
+    font-size: 28px;
+  }
+
+  .preco {
+    font-size: 40px;
+  }
+
+  .mapa-box iframe {
+    height: 350px;
   }
 }

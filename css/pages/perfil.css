@@ -90,8 +90,8 @@
   grid-column: 1 / -1;
 }
 
-.perfil-ativo {
-  color: var(--verde) !important;
+.dado-perfil .perfil-ativo {
+  color: var(--verde);
 }
 
 .btn-alterar {

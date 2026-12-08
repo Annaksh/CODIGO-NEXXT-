@@ -6,6 +6,7 @@ body {
   background: linear-gradient(to bottom, #020202, #050505, #020202);
   font-family: "Poppins", sans-serif;
   color: white;
-  overflow-x: hidden;
-  overflow-y: auto;
+  /* "clip" corta o que vaza para os lados sem criar uma barra de rolagem
+     extra, então o header com position: sticky continua funcionando */
+  overflow-x: clip;
 }

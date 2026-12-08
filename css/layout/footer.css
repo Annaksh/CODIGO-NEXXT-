@@ -15,6 +15,7 @@
 
 .rodape-logo {
   width: 320px;
+  max-width: 100%; /* não estoura a tela em celulares pequenos */
 }
 
 .rodape-logo img {

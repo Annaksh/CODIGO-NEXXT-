@@ -8,6 +8,7 @@
   background: linear-gradient(90deg, #39ff14, #00c853);
   color: #000;
   text-decoration: none;
+  display: inline-block; /* sem isso o transform do hover não funciona em <a> */
   padding: 15px 32px;
   border-radius: 14px;
   font-weight: 700;
@@ -30,6 +31,7 @@
   left: -120px;
   transform: rotate(25deg);
   transition: 0.6s;
+  pointer-events: none;
 }
 
 .btn-topo:hover::before,

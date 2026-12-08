@@ -2,13 +2,6 @@
    ÁREA DO CLIENTE - NEXXT TELECOM
 ========================================== */
 
-html,
-body {
-  width: 100%;
-  min-height: 100%;
-  background: #020202;
-}
-
 /* ==========================================
    ESTRUTURA PRINCIPAL
 ========================================== */
@@ -43,6 +36,10 @@ body {
   border-right: 1px solid rgba(57, 255, 20, 0.12);
   position: sticky;
   top: 0;
+  /* sem estas 3 linhas o menu estica até o fim da página e o sticky não age */
+  align-self: flex-start;
+  height: 100vh;
+  overflow-y: auto;
 }
 
 .logo-cliente {
@@ -51,6 +48,10 @@ body {
   align-items: center;
   justify-content: center;
   margin-bottom: 45px;
+}
+
+.logo-cliente a {
+  display: block;
 }
 
 .logo-cliente img {
@@ -104,7 +105,7 @@ body {
 
 .conteudo-cliente {
   flex: 1;
-  width: calc(100% - 270px);
+  min-width: 0; /* impede a tabela de faturas de alargar a página */
   padding: 50px;
 }
 
@@ -313,6 +314,9 @@ body {
     width: 100%;
     min-width: 100%;
     min-height: auto;
+    height: auto;
+    overflow-y: visible;
+    align-self: stretch;
     padding: 25px 20px;
     position: static;
     border-right: none;
